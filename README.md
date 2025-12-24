@@ -1,6 +1,6 @@
-# Portland AV Co. Marketing Website
+# Monarch AV Solutions Marketing Website
 
-A production-ready marketing website for an AV production company based in Portland, Oregon. Built with Next.js, TypeScript, and Tailwind CSS.
+A production-ready marketing website for Monarch AV Solutions, an AV production company based in Portland, Oregon. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
 
@@ -100,16 +100,16 @@ Update company information in `lib/config.ts`:
 
 ```typescript
 export const companyConfig = {
-  name: 'Portland AV Co.',        // Change company name
-  phone: '(503) 555-0123',        // Update phone number
-  email: 'info@portlandavco.com', // Update email
+  name: 'Monarch AV Solutions',        // Company name
+  phone: '(503) 555-0123',             // Update phone number
+  email: 'info@monarchavsolutions.com', // Update email
   // ... other settings
 }
 ```
 
 ### Domain & URLs
 
-Update the domain in:
+The site is configured for `monarchavsolutions.com`. If you use a different domain, update:
 - `app/sitemap.ts` - Update `baseUrl` with your actual domain
 - `app/robots.ts` - Update sitemap URL with your actual domain
 - `app/layout.tsx` - Update OpenGraph URL if needed

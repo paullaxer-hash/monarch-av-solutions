@@ -16,7 +16,16 @@ Your project has been updated with the company name "Monarch AV Solutions" and c
 
 ### Step 2: Push to GitHub
 
-Run these commands in your terminal:
+**Option A: Use the setup script (easiest)**
+
+```bash
+cd "/Users/paullaxer/Desktop/2026 DEV/Laxer Media Rentals"
+./setup-github.sh
+```
+
+The script will prompt you for your GitHub username and handle everything automatically.
+
+**Option B: Manual setup**
 
 ```bash
 cd "/Users/paullaxer/Desktop/2026 DEV/Laxer Media Rentals"
